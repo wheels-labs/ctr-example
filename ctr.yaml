@@ -1,0 +1,8 @@
+apiVersion: wheels/draft
+kind: Container
+metadata: {name: example}
+spec:
+  title: An example container image
+  description: Minimal Ubuntu container image built with Buildah to show how ctr.yaml works.
+  tags: [example, linux]
+  prebuilt: true
