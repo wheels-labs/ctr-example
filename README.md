@@ -16,5 +16,5 @@ recipes:
   podman:
     containers:
       - name: main
-        ctr: example@v0.0.1
+        ctr: wheels-labs/example:v0.0.2
 ```
